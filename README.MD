@@ -78,7 +78,6 @@ Belirlediğiniz bütçeye göre minimum komisyon / maksimum verim prensibiyle ç
 
 ![Akıllı Sepet](./images/akilli-sepet.png)
 ![İlk İzlenim](./images/ilk-izlenim.png)
-![Portföy Simülasyonu](./images/portfoy.png)
 
 
 ### Portföy ve Simülasyon Yönetimi
