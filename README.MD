@@ -30,7 +30,7 @@ Platform; sürdürülebilirlik, ölçeklenebilirlik ve yüksek performans gözet
 
 ### 🏛️ Backend & Yazılım Mimarisi
 
-- **Çatı:** C# & .NET 9
+- C# & .NET 9
 - **Mimari Desen:** Clean Architecture — Domain, Application, Infrastructure ve Presentation katmanları tam izolasyonuyla.
 - **Orkestrasyon:** .NET Aspire ile mikroservis benzeri bağımlılık yönetimi, geliştirme ortamı ve telemetri.
 - **Veritabanı & ORM:** PostgreSQL + Entity Framework Core
@@ -39,7 +39,7 @@ Platform; sürdürülebilirlik, ölçeklenebilirlik ve yüksek performans gözet
 
 ### 💻 Frontend
 
-- **Çatı:** Next.js & React
+- Next.js & React
 - **Stil & Tasarım:** TailwindCSS ve modern animasyon kütüphaneleriyle responsive, akıcı kullanıcı deneyimi.
 
 ### 🧪 Kalite Güvencesi
